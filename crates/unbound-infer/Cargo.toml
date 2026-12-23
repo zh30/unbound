@@ -1,0 +1,17 @@
+[package]
+name = "unbound-infer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "M2 Max 64GB memory budget validator, UDS/SHM worker IPC protocol, inference backend traits, and worker restart policy."
+
+[dependencies]
+unbound-core.workspace = true
+bytes.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+uuid.workspace = true

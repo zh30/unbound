@@ -1,0 +1,32 @@
+[package]
+name = "unbound-mac"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "macOS native perception, AXUIElement compression, ScreenCaptureKit ROI diffing, human preemption, and overlay interfaces."
+
+[features]
+default = []
+macos-native = [
+    "dep:objc2",
+    "dep:objc2-foundation",
+    "dep:objc2-app-kit",
+    "dep:objc2-screen-capture-kit",
+    "dep:core-graphics",
+    "dep:accessibility-sys",
+]
+
+[dependencies]
+unbound-core.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = { version = "0.6", optional = true }
+objc2-foundation = { version = "0.3", optional = true }
+objc2-app-kit = { version = "0.3", optional = true }
+objc2-screen-capture-kit = { version = "0.3", optional = true }
+core-graphics = { version = "0.25", optional = true }
+accessibility-sys = { version = "0.2", optional = true }
