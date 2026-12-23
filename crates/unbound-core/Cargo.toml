@@ -1,0 +1,13 @@
+[package]
+name = "unbound-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Core action model, L0 reflex router, safety gate, session FSM, and dual-track GPU scheduler for Unbound."
+
+[dependencies]
+serde.workspace = true
+tokio-util.workspace = true
+uuid.workspace = true

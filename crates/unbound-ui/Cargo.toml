@@ -1,0 +1,19 @@
+[package]
+name = "unbound-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "UI view models, latency telemetry snapshots, and optional GPUI native frontend for Unbound."
+
+[features]
+default = []
+gpui-ui = ["dep:gpui"]
+
+[dependencies]
+unbound-core.workspace = true
+serde.workspace = true
+
+[target.'cfg(target_os = "macos")'.dependencies]
+gpui = { version = "0.3", optional = true }

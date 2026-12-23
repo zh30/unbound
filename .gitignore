@@ -1,0 +1,10 @@
+/target
+**/*.rs.bk
+.DS_Store
+*.gguf
+*.safetensors
+*.bin
+*.sock
+.env
+.env.local
+models/
